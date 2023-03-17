@@ -1,3 +1,6 @@
-Welcome to the notes-app wiki!
+Wiki for Notes App project
 
-Currently no features available besides the menu.
+- Add notes
+- List notes
+- List by active/archived
+- List by priority
