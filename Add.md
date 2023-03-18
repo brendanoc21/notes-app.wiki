@@ -1,1 +1,1 @@
-Adding
+Adding contains only the ability to add a single note. 
