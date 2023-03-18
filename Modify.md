@@ -9,4 +9,4 @@ By inputting their respective integers you can access their functions.
 
 * Update requires the index of a note and then inputting new title, priority, category and contents.
 * Archive/Activate requires the index of the note to be modified. 
-* Delet requires the index of a note to be erased. 
+* Delete requires the index of a note to be erased. 
