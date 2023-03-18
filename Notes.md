@@ -1,3 +1,4 @@
+# Capabilities
 Notes can store:
 * Title
 * Priority
