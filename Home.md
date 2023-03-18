@@ -12,7 +12,7 @@ When running the app users will be prompted by a main menu to select from the fo
 
 ***
 
-Once selected the user will be brought to one of three submenus,
+Once selected the user will be brought to one of three submenus. 
 _**Adding**_ contains only the ability to add a single note.
 _**Listing**_ contains all, active or archived notes.
 _**Modifying**_ contains update, delete or archive/activate a note.
