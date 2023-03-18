@@ -1,4 +1,4 @@
-Modifying
+Modifying contains update, delete or archive/activate a note. 
 
 Notes can store:
 
