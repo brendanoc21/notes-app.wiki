@@ -1,1 +1,1 @@
-Searching
+Searching contains by title, category or priority searching. 
