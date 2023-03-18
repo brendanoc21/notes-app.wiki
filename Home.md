@@ -19,4 +19,4 @@ _**Modifying**_ contains update, delete or archive/activate a note.
 _**Searching**_ contains by title, category or priority searching.
 _**Counting**_ contains by priority, category or active status. By active status further contains by active or archived.
 
-_**Saving**_, _**Loading**_ and _**Exiting**_ perform there single functions.
+_**Saving**_, _**Loading**_ and _**Exiting**_ perform their single functions.
