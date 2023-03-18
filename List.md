@@ -1,1 +1,1 @@
-Listing
+Listing contains all, active or archived notes. 
