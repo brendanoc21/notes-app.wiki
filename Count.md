@@ -1,1 +1,1 @@
-Counting
+Counting contains by priority, category or active status. By active status further contains by active or archived. 
